@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharva Nagari-VIII: Premium Township in Nagpur</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://propertysolutionnagpur.com/wp-content/uploads/2024/05/asoeu5p_1699099670_454852126_optOrig-scaled.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh;
+        }
+        .amenity-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .amenity-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .feature-icon {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            height: 60px;
+            width: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: white;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        .cta-section {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+        }
+        .section-heading {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        .section-heading:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #4CAF50, #2E7D32);
+        }
+        .gallery-img {
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+        #Experience{
+            max-height: 800px;
+            object-fit: contain;
+            margin-bottom: 60px;
+        }
+        video{
+            width: auto;
+            height: auto;
+            object-fit: cover;
+        }
+        .videoSec{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            gap: 5px;
+        }
+        .videoSec div{
+            width: 500px;
+        }
+        @media (max-width: 412px) {
+            .videoSec{
+                flex-direction: column;
+                gap: 5px;
+            }
+            .videoSec div{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-4 px-6 fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-green-700">Atharva Nagari-VIII</div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-700 hover:text-green-600 transition">About</a>
+                <a href="#location" class="text-gray-700 hover:text-green-600 transition">Location</a>
+                <a href="#amenities" class="text-gray-700 hover:text-green-600 transition">Amenities</a>
+                <a href="#features" class="text-gray-700 hover:text-green-600 transition">Features</a>
+                <a href="#gallery" class="text-gray-700 hover:text-green-600 transition">Gallery</a>
+                <a href="#contact" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition">Contact Us</a>
+            </div>
+            <button class="md:hidden text-gray-700">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero flex items-center justify-center mt-16">
+        <div class="text-center text-white px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Atharva Nagari-VIII</h1>
+            <h2 class="text-xl md:text-3xl mb-6">Your Premium Township in Nagpur, Maharashtra</h2>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Transform Your Lifestyle with Atharva Nagari-VIII — Where Luxury Meets Sustainability</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-lg transition">Book Your Visit</a>
+                <a href="#about" class="bg-white hover:bg-gray-100 text-green-600 font-semibold px-6 py-3 rounded-lg transition">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">What is Atharva Nagari-VIII?</h2>
+            <div class="mt-12 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <p class="text-lg leading-relaxed">
+                        Atharva Nagari-VIII is a meticulously planned 4-acre mega township located on Besa-Pipla Road in Nagpur. It's a premium township project developed by Atharva Infrastructures, offering a sophisticated living experience with thoughtfully designed luxury apartments that blend elegance with functionality.
+                    </p>
+                    <p class="text-lg leading-relaxed mt-4">
+                        Designed for comfort, convenience, and well-being, this community provides modern homes with top-class features and a wide range of amenities—delivering an elevated way of life for you and your family.
+                    </p>
+                    <p class="text-lg leading-relaxed mt-4">
+                        Atharva Infrastructures guarantees on-time possession with a legacy of successfully delivering 1500 flats prior to committed time. The project is RERA-registered (P50500053130) and approved by all financial banks, ensuring a secured home-buying experience.
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="/Images/AN1.jpeg" alt="Atharva Nagari VIII Township" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- videos  -->
+    <section class="videoSec">
+
+        <div>
+            <video controls>
+                <source src="./videos/AN 1.mp4" />
+            </video>
+        </div>
+        <div>
+            <video controls>
+                <source src="./videos/AN2_2.mp4" />
+            </video>
+        </div>
+        <div>
+            <video controls>
+                <source  src="./videos/AN 3.mp4" />
+            </video>
+        </div>
+
+    </section>
+
+    <!-- Who is it for -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Who is it for?</h2>
+            <div class="mt-12 max-w-3xl mx-auto">
+                <p class="text-lg text-center leading-relaxed">
+                    Ideal for families, professionals, and senior citizens who seek a secure, vibrant, and smartly designed residential community in Nagpur. If you value high-quality construction, eco-friendly features, and plentiful recreational options, Atharva Nagari-VIII is built with you in mind.
+                </p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="mx-auto feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Families</h3>
+                    <p>Safe, spacious living spaces with amenities for all age groups and educational institutions nearby.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="mx-auto feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Professionals</h3>
+                    <p>Modern homes with smart features, excellent connectivity, and dedicated workspace options.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="mx-auto feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Senior Citizens</h3>
+                    <p>Thoughtfully designed spaces with senior-friendly features and dedicated relaxation areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Strategic Location</h2>
+            <div class="mt-12 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="https://propertysolutionnagpur.com/wp-content/uploads/2024/05/asoeu5p_1699099670_454852126_optOrig-scaled.jpg" alt="Atharva Nagari VIII Location" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-8">
+                    <h3 class="text-2xl font-semibold mb-4">Perfect Connectivity</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2"><i class="fas fa-check-circle mt-1"></i></span>
+                            <span>Located on <strong>Besa-Pipla Road</strong> with excellent connectivity</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2"><i class="fas fa-check-circle mt-1"></i></span>
+                            <span>Just <strong>2 minutes</strong> from key landmarks like Zudio, Croma, and Palloti School</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2"><i class="fas fa-check-circle mt-1"></i></span>
+                            <span><strong>5 minutes</strong> away from D-mart</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2"><i class="fas fa-check-circle mt-1"></i></span>
+                            <span>Excellent connectivity from all major transport hubs like <strong>Airport, Railway Station and Bus Stand</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2"><i class="fas fa-check-circle mt-1"></i></span>
+                            <span>Educational institutions, healthcare facilities, and shopping centers in close proximity</span>
+                        </li>
+                    </ul>
+                    <p class="mt-6 text-lg">
+                        Located in Nagpur, Atharva Nagari-VIII lets you enjoy city accessibility with an oasis of peace and leisure activities inside the township.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Premium Amenities</h2>
+            <p class="text-center mt-4 mb-12 max-w-2xl mx-auto">
+                Everything you need—from swimming pools to meditation centers—awaits within the secure, gated community.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg amenity-card">
+                    <img src="https://atharvainfrastructuresnagpur.com/wp-content/uploads/2024/09/Club-how-with-swimming-pool-close-photo-nagari-viii-besa-pipla-phata-nagpur-scaled.jpg" alt="Swimming Pool" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Swimming Pool</h3>
+                        <p class="text-gray-600">Dive into luxury with our state-of-the-art swimming pool, perfect for relaxation and exercise.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg amenity-card">
+                    <img src="https://imgcdn.houssed.com/Assets/Files/Projects/12184/Amenities/8d4fa8a44f485d620414eec87dbeab75.webp" alt="Club House" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Club House with Gym</h3>
+                        <p class="text-gray-600">A fully-equipped modern gym and clubhouse for your fitness and recreational needs.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg amenity-card">
+                    <img src="/Images/AN4.avif" alt="Multi Purpose Hall" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Multi Purpose AC Hall</h3>
+                        <p class="text-gray-600">Host gatherings, celebrations, and community events in our spacious air-conditioned hall.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h4 class="font-semibold">Jogging/Walking Track</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h4 class="font-semibold">Meditation/Yoga Centre</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h4 class="font-semibold">Indoor Games</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h4 class="font-semibold">CCTV at Common Passage</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h4 class="font-semibold">Ample Car Parking</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-charging-station"></i>
+                    </div>
+                    <h4 class="font-semibold">Electric Car Charging</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h4 class="font-semibold">Landscape Garden</h4>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow text-center">
+                    <div class="text-green-600 text-3xl mb-3">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h4 class="font-semibold">Children Play Area</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Premium Features</h2>
+            <p class="text-center mt-4 mb-12 max-w-2xl mx-auto">
+                Atharva Nagari-VIII uniquely combines comfort, technology, and sustainability in one vibrant township.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-brush"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">POP in Drawing Hall & One Bedroom</h3>
+                    <p class="text-gray-600 text-center">Elegant interior finishing with plaster of paris work in living room and bedroom.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Modular Kitchen</h3>
+                    <p class="text-gray-600 text-center">Contemporary modular kitchen with high-quality fixtures and ample storage space.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Sewage Treatment Plant</h3>
+                    <p class="text-gray-600 text-center">Eco-friendly sewage treatment for sustainable water management.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-doorbell"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Video Door Bell</h3>
+                    <p class="text-gray-600 text-center">Smart security with video doorbell for enhanced safety and convenience.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Solar for Common Areas</h3>
+                    <p class="text-gray-600 text-center">Sustainable energy solution with solar power for common area electricity.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Rain Water Harvesting</h3>
+                    <p class="text-gray-600 text-center">Sustainable water conservation through advanced rainwater harvesting system.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">24 Hrs Security</h3>
+                    <p class="text-gray-600 text-center">Round-the-clock security personnel ensuring your safety and peace of mind.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Power Backup With Generator</h3>
+                    <p class="text-gray-600 text-center">Uninterrupted power supply with generator backup for essential areas.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">24 X 7 Water Supply</h3>
+                    <p class="text-gray-600 text-center">Consistent water supply throughout the day for all your household needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Township Gallery</h2>
+            <p class="text-center mt-4 mb-12 max-w-2xl mx-auto">
+                Explore the beauty and elegance of Atharva Nagari-VIII through our gallery.
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://propertysolutionnagpur.com/wp-content/uploads/2024/05/asoeu5p_1699099670_454852126_optOrig-scaled.jpg" alt="Aerial View" class="w-full gallery-img">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://atharvainfrastructuresnagpur.com/wp-content/uploads/2024/09/Club-how-with-swimming-pool-close-photo-nagari-viii-besa-pipla-phata-nagpur-scaled.jpg" alt="Swimming Pool" class="w-full gallery-img">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="/Images/AN1.jpeg" alt="Township View" class="w-full gallery-img">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://imagecdn.99acres.com/media1/29966/18/599338821M-1748159230322.jpg" alt="Apartment Interior" class="w-full gallery-img">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="/Images/AN2.jpeg" alt="Building Exterior" class="w-full gallery-img">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="/Images/AN3.jpeg" alt="Amenities" class="w-full gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Completed Projects Section -->
+    <section id="gallery" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Completed Projects</h2>
+            <p class="text-center mt-4 mb-12 max-w-2xl mx-auto">
+                <b>High satisfaction rate of buyers.</b>
+            </p>
+            
+            <div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="C:\Users\auchi\Downloads\completed project of Atharva infrastructure since 2007 to 2024 Nagari 7 to 8 HD photo (1) (1).png" id="Experience" alt="Aerial View" width="100%" >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Why Choose Atharva Nagari-VIII?</h2>
+            
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex">
+                    <div class="mr-4 text-green-600 text-2xl">
+                        <i class="fas fa-check-circle mt-1"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Premium Location</h3>
+                        <p class="text-gray-600">Strategically located on Besa-Pipla Road with proximity to major landmarks, shopping centers, and transport hubs.</p>
+                    </div>
+                </div>
+                
+                <div class="flex">
+                    <div class="mr-4 text-green-600 text-2xl">
+                        <i class="fas fa-check-circle mt-1"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Luxury Living</h3>
+                        <p class="text-gray-600">Thoughtfully designed luxury apartments that blend elegance with functionality and premium amenities.</p>
+                    </div>
+                </div>
+                
+                <div class="flex">
+                    <div class="mr-4 text-green-600 text-2xl">
+                        <i class="fas fa-check-circle mt-1"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Sustainable Features</h3>
+                        <p class="text-gray-600">Eco-friendly solutions including solar power, rainwater harvesting, and sewage treatment plant.</p>
+                    </div>
+                </div>
+                
+                <div class="flex">
+                    <div class="mr-4 text-green-600 text-2xl">
+                        <i class="fas fa-check-circle mt-1"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Advanced Security</h3>
+                        <p class="text-gray-600">Round-the-clock security with CCTV surveillance, video doorbell, and secure gated community.</p>
+                    </div>
+                </div>
+                
+                <div class="flex">
+                    <div class="mr-4 text-green-600 text-2xl">
+                        <i class="fas fa-check-circle mt-1"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Proven Track Record</h3>
+                        <p class="text-gray-600">Atharva Infrastructures has a legacy of successfully delivering 1500 flats prior to committed time.</p>
+                    </div>
+                </div>
+                
+                <div class="flex">
+                    <div class="mr-4 text-green-600 text-2xl">
+                        <i class="fas fa-check-circle mt-1"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">RERA Registered</h3>
+                        <p class="text-gray-600">MAHA RERA registered project (P50500053130) with approvals from all financial banks for secured buying.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RERA Section -->
+    <section class="py-12 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-4xl">
+            <div class="bg-white p-8 rounded-lg shadow-lg border border-gray-200">
+                <h3 class="text-2xl font-semibold text-center mb-4">MAHA RERA Registration</h3>
+                <p class="text-center mb-4">
+                    <strong>MAHA RERA No.: P50500053130</strong>
+                </p>
+                <p class="text-center mb-6">
+                    To know more details and verify our credentials, visit the official MAHA RERA project page below:
+                </p>
+                <div class="text-center">
+                    <a href="https://maharera.mahaonline.gov.in/" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-lg inline-block transition">
+                        Project Details & Official Info (P50500053130)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-16 px-4 text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to elevate your living standards?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Discover the perfect blend of luxury, safety, and sustainability at Atharva Nagari-VIII.
+            </p>
+            <a href="#contact" class="bg-white text-green-700 hover:bg-gray-100 font-semibold px-8 py-3 rounded-lg inline-block transition text-lg">Book Your Visit Now</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 bg-white">
+        <div class="contact-container">
+            <h2 class="text-3xl md:text-4xl font-bold text-center section-heading">Contact Us</h2>
+            
+            <div class="mt-12 flex flex-col md:flex-row gap-8">
+                <div class="md:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg h-full">
+                        <h3 class="text-2xl font-semibold mb-6">Get in Touch</h3>
+                        <form action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+                        <input type="hidden" name="access_key" value="6cb8fd75-e808-4ca9-b894-0819c97c5c95">
+                            <div>
+                                <label class="block text-gray-700 mb-2">Full Name</label>
+                                <input type="text" name="Full-name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Enter your name">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2">Email Address</label>
+                                <input type="email" name="Email-id" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Enter your email">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" name="Phone-no" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Enter your phone number">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2">Message</label>
+                                <textarea class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 h-32" name="Message" placeholder="Enter your message"></textarea>
+                            </div>
+                            <button type="submit" class="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-lg transition w-full">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg h-full">
+                        <h3 class="text-2xl font-semibold mb-6">Corporate Office</h3>
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="mr-4 text-green-600 text-xl">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Address</h4>
+                                    <p>Mahal, Nagpur Maharashtra - 440032</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="mr-4 text-green-600 text-xl">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Phone</h4>
+                                    <p>+91  90759 80768</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="mr-4 text-green-600 text-xl">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Email</h4>
+                                    <p>genz16212002@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold mb-4">Business Hours</h4>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <div>Monday - Friday:</div>
+                                    <div>9:00 AM - 7:00 PM</div>
+                                    <div>Saturday:</div>
+                                    <div>9:00 AM - 5:00 PM</div>
+                                    <div>Sunday:</div>
+                                    <div>10:00 AM - 3:00 PM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex space-x-4 mt-6">
+                                <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-facebook"></i></a>
+                                <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-youtube"></i></a>
+                                <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Atharva Nagari-VIII</h3>
+                    <p class="mb-4">
+                        Make Atharva Nagari-VIII your new address and live the lifestyle you deserve!
+                    </p>
+                    <p>
+                        MAHA RERA No.: P50500053130
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="hover:text-green-400 transition">About</a></li>
+                        <li><a href="#amenities" class="hover:text-green-400 transition">Amenities</a></li>
+                        <li><a href="#features" class="hover:text-green-400 transition">Features</a></li>
+                        <li><a href="#gallery" class="hover:text-green-400 transition">Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-green-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contact Info</h3>
+                    <address class="not-italic">
+                      Mahal, Nagpur                        
+                      Maharashtra, India
+                    </address>
+                    <Contact Info class="not -italic">
+                        90759 80768
+                    <p class="mt-4">
+                        <a href="mailto:genz16212002@gmail.com" class="hover:text-green-400 transition">genz16212002@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p>&copy; 2025 Atharva Infrastructures. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-green-600 text-white p-3 rounded-full shadow-lg hover:bg-green-700 transition hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Show/hide back to top button
+        window.onscroll = function() {
+            if (document.body.scrollTop > 500 || document.documentElement.scrollTop > 500) {
+                document.getElementById("backToTop").classList.remove("hidden");
+            } else {
+                document.getElementById("backToTop").classList.add("hidden");
+            }
+        };
+        
+        // Smooth scroll to top
+        document.getElementById("backToTop").onclick = function() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        };
+        
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
